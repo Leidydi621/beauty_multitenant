@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Django
+*.sqlite3
+backend/staticfiles/
+backend/media/
+
+# Node
+node_modules/
+dist/
+.vite/
+frontend/coverage/
+
+# Entornos
+.env
+.env.*
+!.env.example
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Artefactos generados
+*.log
+openapi.generated.yaml
+celerybeat-schedule
+celerybeat.pid
